@@ -145,4 +145,4 @@ This repository serves as the official landing page for Abberancy. The software 
 **Get the most recent version of Abberancy today!**
 
 ---
-**Last updated:** 2026-12-10 23:53:32 UTC
+**Last updated:** 2026-12-11 14:27:13 UTC
